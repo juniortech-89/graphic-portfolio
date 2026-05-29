@@ -58,13 +58,12 @@ HERO SECTION
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
     padding: 80px 50px;
     gap: 40px;
 }
 
 .hero-text h2{
-    font-size: 45px;
+    font-size: 55px;
     margin-bottom: 20px;
 }
 
@@ -366,45 +365,6 @@ footer{
 
 }
 
-
-
-
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
-
-@media(max-width: 768px){
-
-    .hero{
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .hero-text h2{
-        font-size: 35px;
-    }
-
-    .work-container{
-        flex-direction: column;
-    }
-
-    .about-content{
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .gallery-container{
-        grid-template-columns: 1fr;
-    }
-
-    .contact-section{
-        flex-direction: column;
-    }
-
-    nav{
-        flex-direction: column;
-        gap: 20px;
-    }
 
 }
 
